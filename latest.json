@@ -1,8 +1,8 @@
 {
   "source": "Bitstamp BTCUSD public OHLC; standard non-Heikin-Ashi daily candles",
-  "generated_utc": "2026-12-14T16:20:58.613447+00:00",
+  "generated_utc": "2026-12-15T20:52:47.985820+00:00",
   "last_completed_candles": {
-    "day": "2026-12-13",
+    "day": "2026-12-14",
     "week_ending_sunday": "2026-12-13",
     "month_ending": "2026-11-30"
   },
@@ -34,8 +34,8 @@
     "fully_bullish_ordered": false
   },
   "pi_cycle_bottom": {
-    "ema_150": 69384.0259,
-    "sma_471_times_0_745": 60033.7647,
+    "ema_150": 69070.2398,
+    "sma_471_times_0_745": 59933.9033,
     "crossed_today": false,
     "recent_historical_crossovers": [
       "2018-12-16",
