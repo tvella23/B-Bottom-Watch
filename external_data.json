@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-15T20:52:50.768907+00:00",
+  "generated_utc": "2026-12-16T12:52:51.978181+00:00",
   "feeds": {
     "onchain": {
       "status": "unavailable",
@@ -16,13 +16,9 @@
     "fear": {
       "status": "verified",
       "source": "https://api.alternative.me/fng/?limit=120&format=json",
-      "latest_date": "2026-12-15",
+      "latest_date": "2026-12-16",
       "records": 90,
       "data": [
-        {
-          "date": "2026-09-17",
-          "score": 50.0
-        },
         {
           "date": "2026-09-18",
           "score": 56.0
@@ -378,19 +374,19 @@
         {
           "date": "2026-12-15",
           "score": 5.0
+        },
+        {
+          "date": "2026-12-16",
+          "score": 6.0
         }
       ]
     },
     "mvrv_z_delayed": {
       "status": "verified",
       "source": "https://api.bitcoin-data.com/v1/mvrv-zscore",
-      "latest_date": "2026-12-08",
+      "latest_date": "2026-12-09",
       "records": 730,
       "data": [
-        {
-          "date": "2024-12-09",
-          "mvrvZscore": 3.0066
-        },
         {
           "date": "2024-12-10",
           "mvrvZscore": 2.9659
@@ -3306,19 +3302,19 @@
         {
           "date": "2026-12-08",
           "mvrvZscore": -0.1283
+        },
+        {
+          "date": "2026-12-09",
+          "mvrvZscore": -0.031
         }
       ]
     },
     "realized_price_delayed": {
       "status": "verified",
       "source": "https://api.bitcoin-data.com/v1/realized-price",
-      "latest_date": "2026-12-08",
+      "latest_date": "2026-12-09",
       "records": 730,
       "data": [
-        {
-          "date": "2024-12-09",
-          "realizedPrice": 38519.7
-        },
         {
           "date": "2024-12-10",
           "realizedPrice": 38668.4
@@ -6234,19 +6230,19 @@
         {
           "date": "2026-12-08",
           "realizedPrice": 51504.5
+        },
+        {
+          "date": "2026-12-09",
+          "realizedPrice": 51370.48
         }
       ]
     },
     "long_term_holders": {
       "status": "verified",
       "source": "https://api.bitcoin-data.com/v1/lth-net-position-change-365d-btc",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "records": 730,
       "data": [
-        {
-          "date": "2024-12-13",
-          "lthNetPositionChange365dBtc": -1456813.7149243
-        },
         {
           "date": "2024-12-14",
           "lthNetPositionChange365dBtc": -1468440.5874871
@@ -9162,6 +9158,10 @@
         {
           "date": "2026-12-14",
           "lthNetPositionChange365dBtc": 619612.1656082
+        },
+        {
+          "date": "2026-12-15",
+          "lthNetPositionChange365dBtc": 614865.9246289
         }
       ]
     },
