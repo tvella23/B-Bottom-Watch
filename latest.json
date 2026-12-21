@@ -1,9 +1,9 @@
 {
   "source": "Bitstamp BTCUSD public OHLC; standard non-Heikin-Ashi daily candles",
-  "generated_utc": "2026-12-20T07:04:10.701881+00:00",
+  "generated_utc": "2026-12-21T07:51:51.871089+00:00",
   "last_completed_candles": {
-    "day": "2026-12-19",
-    "week_ending_sunday": "2026-12-13",
+    "day": "2026-12-20",
+    "week_ending_sunday": "2026-12-20",
     "month_ending": "2026-11-30"
   },
   "quality": {
@@ -20,22 +20,22 @@
   },
   "weekly_ema_ribbon": {
     "ema_values": {
-      "20": 68138.1123,
-      "25": 69425.5107,
-      "30": 70549.079,
-      "35": 71598.7898,
-      "40": 72580.0489,
-      "45": 73476.7273,
-      "50": 74272.8646,
-      "55": 74958.6281
+      "20": 66068.4083,
+      "25": 67654.796,
+      "30": 68991.4752,
+      "35": 70199.2026,
+      "40": 71303.2767,
+      "45": 72299.7487,
+      "50": 73180.055,
+      "55": 73938.8992
     },
-    "completed_week_close": 47577.02,
+    "completed_week_close": 46406.22,
     "close_above_all": false,
     "fully_bullish_ordered": false
   },
   "pi_cycle_bottom": {
-    "ema_150": 67528.5585,
-    "sma_471_times_0_745": 59419.0068,
+    "ema_150": 67248.7924,
+    "sma_471_times_0_745": 59317.3597,
     "crossed_today": false,
     "recent_historical_crossovers": [
       "2018-12-16",
